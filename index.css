@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 210 40% 99%;
+    --foreground: 220 26% 14%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 26% 14%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 26% 14%;
+
+    /* Calm hospital blue as primary */
+    --primary: 222 84% 56%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Soft neutral panels */
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 220 26% 20%;
+
+    --muted: 210 30% 94%;
+    --muted-foreground: 215 15% 50%;
+
+    /* Teal accent for highlights */
+    --accent: 174 66% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 222 84% 56%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 222 47% 11%;
+    --sidebar-foreground: 210 20% 96%;
+    --sidebar-primary: 222 84% 56%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 222 47% 16%;
+    --sidebar-accent-foreground: 210 20% 96%;
+    --sidebar-border: 222 36% 18%;
+    --sidebar-ring: 222 84% 56%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(222 84% 56%) 0%, hsl(174 66% 45%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(174 66% 45%) 0%, hsl(199 89% 60%) 100%);
+    --shadow-sm: 0 1px 2px 0 hsl(200 20% 10% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(200 20% 10% / 0.1), 0 2px 4px -2px hsl(200 20% 10% / 0.1);
+    --shadow-lg: 0 10px 15px -3px hsl(200 20% 10% / 0.1), 0 4px 6px -4px hsl(200 20% 10% / 0.1);
+  }
+
+  .dark {
+    --background: 222 47% 6%;
+    --foreground: 210 20% 96%;
+
+    --card: 222 47% 10%;
+    --card-foreground: 210 20% 96%;
+
+    --popover: 222 47% 10%;
+    --popover-foreground: 210 20% 96%;
+
+    --primary: 222 84% 65%;
+    --primary-foreground: 222 47% 10%;
+
+    --secondary: 217 33% 17%;
+    --secondary-foreground: 210 20% 96%;
+
+    --muted: 217 33% 17%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 174 66% 50%;
+    --accent-foreground: 222 47% 10%;
+
+    --destructive: 0 62% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 60% 40%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 80% 45%;
+    --warning-foreground: 0 0% 100%;
+
+    --border: 217 33% 20%;
+    --input: 217 33% 20%;
+    --ring: 222 84% 65%;
+
+    --sidebar-background: 222 47% 4%;
+    --sidebar-foreground: 210 20% 96%;
+    --sidebar-primary: 222 84% 65%;
+    --sidebar-primary-foreground: 222 47% 10%;
+    --sidebar-accent: 222 47% 12%;
+    --sidebar-accent-foreground: 210 20% 96%;
+    --sidebar-border: 222 47% 16%;
+    --sidebar-ring: 222 84% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    background-image:
+      radial-gradient(circle at top left, hsl(var(--primary) / 0.06), transparent 60%),
+      radial-gradient(circle at top right, hsl(var(--accent) / 0.06), transparent 55%);
+  }
+}
